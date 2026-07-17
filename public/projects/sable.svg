@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+  <defs>
+    <radialGradient id="g"><stop stop-color="#96A7B4"/><stop offset=".45" stop-color="#4A5865"/><stop offset="1" stop-color="#151A20"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="900" height="720" fill="url(#g)"/>
+  <g transform="translate(450 360)" fill="none">
+    <path d="M0-220 190-110 190 110 0 220-190 110-190-110Z" stroke="#E9F0F1" stroke-width="2" opacity=".55"/>
+    <path d="M0-220V0l190 110M0 0-190 110M0 0l190-110M0 0-190-110M0 220V0" stroke="#E9F0F1" opacity=".3"/>
+    <circle r="116" stroke="#C9A876" stroke-width="2" stroke-dasharray="4 10"/>
+    <circle r="74" fill="#C9A876" opacity=".18" filter="url(#glow)"/>
+    <circle r="16" fill="#F7F5EF" stroke="none"/>
+  </g>
+  <g fill="#C9A876">
+    <circle cx="450" cy="140" r="8"/><circle cx="640" cy="250" r="8"/><circle cx="640" cy="470" r="8"/><circle cx="450" cy="580" r="8"/><circle cx="260" cy="470" r="8"/><circle cx="260" cy="250" r="8"/>
+  </g>
+  <text x="46" y="650" fill="#E9F0F1" font-family="monospace" font-size="14" letter-spacing="3">DECENTRALISED / CONNECTED / CLEAR</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+  <rect width="900" height="720" fill="#E9E6DC"/>
+  <path d="M0 550C130 420 239 620 366 450s244 30 330-122S830 204 900 180v540H0Z" fill="#2E4A3D"/>
+  <path d="M0 610c148-66 248 12 371-87s219 9 316-87 145-103 213-115" fill="none" stroke="#C9A876" stroke-width="3"/>
+  <g transform="translate(105 88)">
+    <rect width="335" height="420" rx="168" fill="#F7F5EF"/>
+    <path d="M168 340c-5-126 12-203 86-259M167 340c-18-98-62-149-117-190" fill="none" stroke="#2E4A3D" stroke-width="3"/>
+    <path d="M188 214c64-5 104-39 118-97-69-6-111 32-118 97ZM147 255c-53-5-86-34-99-82 58-5 94 27 99 82Z" fill="#8FA894"/>
+    <circle cx="168" cy="340" r="38" fill="#C9A876" opacity=".5"/>
+  </g>
+  <g transform="translate(535 110)">
+    <text fill="#2E4A3D" font-family="serif" font-size="72">Verda</text>
+    <text y="54" fill="#7C8B99" font-family="monospace" font-size="12" letter-spacing="2">GROW WITH INTENTION</text>
+    <line y1="98" x2="250" y2="98" stroke="#2E4A3D" opacity=".25"/>
+    <text y="162" fill="#2E4A3D" font-family="serif" font-size="54">−38%</text>
+    <text y="194" fill="#7C8B99" font-family="monospace" font-size="11">ACQUISITION COST</text>
+  </g>
+</svg>

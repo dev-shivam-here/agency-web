@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4C795"/><stop offset="1" stop-color="#886C45"/></linearGradient></defs>
+  <rect width="900" height="720" fill="#181C1D"/>
+  <circle cx="720" cy="80" r="300" fill="url(#b)" opacity=".16"/>
+  <g stroke="#C9A876" fill="none" opacity=".6">
+    <circle cx="450" cy="360" r="240"/><circle cx="450" cy="360" r="170"/><circle cx="450" cy="360" r="90"/>
+    <path d="M210 360h480M450 120v480" stroke-dasharray="5 10"/>
+  </g>
+  <g fill="#F7F5EF">
+    <circle cx="450" cy="360" r="24"/><circle cx="450" cy="120" r="10"/><circle cx="690" cy="360" r="10"/><circle cx="450" cy="600" r="10"/><circle cx="210" cy="360" r="10"/>
+  </g>
+  <g transform="translate(94 104)">
+    <rect width="270" height="152" rx="12" fill="#F7F5EF"/>
+    <rect x="24" y="28" width="85" height="8" rx="4" fill="#2E4A3D"/>
+    <rect x="24" y="56" width="200" height="5" rx="2" fill="#B6B9B2"/>
+    <rect x="24" y="74" width="158" height="5" rx="2" fill="#D1D2CC"/>
+    <path d="M24 125l40-24 38 10 45-43 40 25 55-50" fill="none" stroke="#C9A876" stroke-width="4"/>
+  </g>
+  <g transform="translate(578 474)">
+    <rect width="218" height="118" rx="12" fill="#2E4A3D"/>
+    <text x="24" y="42" fill="#C9A876" font-family="monospace" font-size="12">ACTIVATION</text>
+    <text x="24" y="88" fill="#F7F5EF" font-family="serif" font-size="44">2.4×</text>
+  </g>
+</svg>
